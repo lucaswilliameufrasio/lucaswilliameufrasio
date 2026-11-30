@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="180.75" viewBox="0 0 840 180.75" role="img" aria-labelledby="title">
+<title id="title">jira-mcp: Production-ready Model Context Protocol server for Jira Cloud and Data Center. Go binary with local stdio, self-hosted HTTP/OAuth, contract tests, pinned CI, and releases for Linux, macOS, and Windows. (Go, release v1.3.0, pushed 2026-11-30)</title>
+<rect x="0.5" y="0.5" width="839" height="179.75" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="28" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" fill="#e7e3d8" font-weight="600">jira-mcp</text>
+<text x="812" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a9a69e" text-anchor="end">↗</text>
+<text x="28" y="75.25" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#cfccc2">Production-ready Model Context Protocol server for Jira Cloud and Data Center. Go binary with</text>
+<text x="28" y="98.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#cfccc2">local stdio, self-hosted HTTP/OAuth, contract tests, pinned CI, and releases for Linux, macOS,</text>
+<text x="28" y="121.75" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#cfccc2">and Windows.</text>
+<text x="28" y="154.75" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#76b7a8" letter-spacing="0.6">GO · RELEASE V1.3.0 · PUSHED 2026-11-30</text>
+</svg>

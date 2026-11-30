@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="270.09999999999997" viewBox="0 0 420 270.09999999999997" role="img" aria-labelledby="title">
+<title id="title">guajara: Rust CLI + guided TUI to manage ~/.ssh/config and /etc/hosts. Lossless editing, diff preview before every write, atomic saves, and SSH port-forward tracking with live tunnel status. (Rust, release v0.4.0, pushed 2026-11-16)</title>
+<rect x="0.5" y="0.5" width="419" height="269.09999999999997" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="22" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#e7e3d8" font-weight="600">guajara</text>
+<text x="398" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
+<text x="22" y="78.35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">Rust CLI + guided TUI to manage</text>
+<text x="22" y="104.69999999999999" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">~/.ssh/config and /etc/hosts. Lossless</text>
+<text x="22" y="131.04999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">editing, diff preview before every</text>
+<text x="22" y="157.39999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">write, atomic saves, and SSH</text>
+<text x="22" y="183.74999999999997" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">port-forward tracking with live tunnel</text>
+<text x="22" y="210.09999999999997" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">status.</text>
+<text x="22" y="244.09999999999997" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST · RELEASE V0.4.0 · PUSHED 2026-11-16</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="296.44999999999993" viewBox="0 0 420 296.44999999999993" role="img" aria-labelledby="title">
+<title id="title">tucupi: Concurrent dependency checker and upgrader with built-in security auditing. Rust TUI across 11 ecosystems (cargo, npm, go, mise, homebrew, pacman...), CVE scanning via OSV.dev/NVD, policy gates, rollback, and secrets in the OS keychain. (Rust, release v0.5.0, pushed 2026-11-30)</title>
+<rect x="0.5" y="0.5" width="419" height="295.44999999999993" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="22" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#e7e3d8" font-weight="600">tucupi</text>
+<text x="398" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
+<text x="22" y="78.35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">Concurrent dependency checker and</text>
+<text x="22" y="104.69999999999999" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">upgrader with built-in security</text>
+<text x="22" y="131.04999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">auditing. Rust TUI across 11 ecosystems</text>
+<text x="22" y="157.39999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">(cargo, npm, go, mise, homebrew,</text>
+<text x="22" y="183.74999999999997" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">pacman...), CVE scanning via</text>
+<text x="22" y="210.09999999999997" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">OSV.dev/NVD, policy gates, rollback, and</text>
+<text x="22" y="236.44999999999996" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">secrets in the OS keychain.</text>
+<text x="22" y="270.44999999999993" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST · RELEASE V0.5.0 · PUSHED 2026-11-30</text>
+</svg>

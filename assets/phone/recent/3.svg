@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="126" viewBox="0 0 420 126" role="img" aria-labelledby="title">
+<title id="title">jira-mcp: Model Context Protocol server for Atlassian Jira — local stdio or remote HTTP with OAuth 2.0, built in Go. (Go, pushed 2026-11-30)</title>
+<rect x="0.5" y="0.5" width="419" height="125" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">jira-mcp</text>
+<text x="398" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
+<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Model Context Protocol server for Atlassian</text>
+<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Jira — local stdio or remote HTTP with…</text>
+<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">GO  ·  PUSHED 2026-11-30</text>
+</svg>

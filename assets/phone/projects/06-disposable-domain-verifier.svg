@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="217.39999999999998" viewBox="0 0 420 217.39999999999998" role="img" aria-labelledby="title">
+<title id="title">disposable-domain-verifier: Disposable-email detector, live at disposable-domain-verifier.lucaswilliameufrasio.com with a daily self-updating blocklist. (Rust, pushed 2026-11-30)</title>
+<rect x="0.5" y="0.5" width="419" height="216.39999999999998" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="22" y="44" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#e7e3d8" font-weight="600">disposable-domain-verifier</text>
+<text x="398" y="42" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
+<text x="22" y="78.35" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">Disposable-email detector, live at</text>
+<text x="22" y="104.69999999999999" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">disposable-domain-verifier.</text>
+<text x="22" y="131.04999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">lucaswilliameufrasio.com with a daily</text>
+<text x="22" y="157.39999999999998" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#cfccc2">self-updating blocklist.</text>
+<text x="22" y="191.39999999999998" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST · PUSHED 2026-11-30</text>
+</svg>
