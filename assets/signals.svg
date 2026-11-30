@@ -1,0 +1,416 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="389" viewBox="0 0 840 389" role="img" aria-labelledby="title">
+<title id="title">21,596 contributions in the last 12 months, 52 public repositories pushed in the last 30 days, 175 original public repositories, on GitHub since 2017. Code by language: Rust 37%, Go 21%, Dart 8%, TypeScript 6%, JavaScript 6%.</title>
+<rect x="0.5" y="0.5" width="839" height="388" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="24" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#f26b38" letter-spacing="1">PUBLIC SIGNALS</text>
+<text x="816" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" text-anchor="end" letter-spacing="1">AS OF 2026-11-30</text>
+<line x1="24" y1="50" x2="816" y2="50" stroke="rgba(231,227,216,0.22)"/>
+<text x="24" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" letter-spacing="0.6">CONTRIBUTIONS · 12 MO</text>
+<text x="24" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#e7e3d8">21,596</text>
+<text x="222" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" letter-spacing="0.6">REPOS PUSHED · 30 DAYS</text>
+<text x="222" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#e7e3d8">52</text>
+<text x="420" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" letter-spacing="0.6">ORIGINAL PUBLIC REPOS</text>
+<text x="420" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#e7e3d8">175</text>
+<text x="618" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" letter-spacing="0.6">ON GITHUB SINCE</text>
+<text x="618" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="30" font-weight="500" fill="#e7e3d8">2017</text>
+<line x1="24" y1="128" x2="816" y2="128" stroke="rgba(231,227,216,0.22)"/>
+<rect x="50" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>14 on 2025-11-30</title></rect>
+<rect x="50" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>24 on 2025-12-01</title></rect>
+<rect x="50" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2025-12-02</title></rect>
+<rect x="50" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>8 on 2025-12-03</title></rect>
+<rect x="50" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2025-12-04</title></rect>
+<rect x="50" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>18 on 2025-12-05</title></rect>
+<rect x="50" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>43 on 2025-12-06</title></rect>
+<text x="64" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Dec</text>
+<rect x="64" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>47 on 2025-12-07</title></rect>
+<rect x="64" y="180" width="11" height="11" fill="#f26b38"><title>124 on 2025-12-08</title></rect>
+<rect x="64" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>34 on 2025-12-09</title></rect>
+<rect x="64" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>14 on 2025-12-10</title></rect>
+<rect x="64" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>29 on 2025-12-11</title></rect>
+<rect x="64" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2025-12-12</title></rect>
+<rect x="64" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2025-12-13</title></rect>
+<rect x="78" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>19 on 2025-12-14</title></rect>
+<rect x="78" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>39 on 2025-12-15</title></rect>
+<rect x="78" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>10 on 2025-12-16</title></rect>
+<rect x="78" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2025-12-17</title></rect>
+<rect x="78" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>28 on 2025-12-18</title></rect>
+<rect x="78" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2025-12-19</title></rect>
+<rect x="78" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2025-12-20</title></rect>
+<rect x="92" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2025-12-21</title></rect>
+<rect x="92" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>12 on 2025-12-22</title></rect>
+<rect x="92" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>8 on 2025-12-23</title></rect>
+<rect x="92" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>12 on 2025-12-24</title></rect>
+<rect x="92" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2025-12-25</title></rect>
+<rect x="92" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>27 on 2025-12-26</title></rect>
+<rect x="92" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2025-12-27</title></rect>
+<rect x="106" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>17 on 2025-12-28</title></rect>
+<rect x="106" y="180" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2025-12-29</title></rect>
+<rect x="106" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2025-12-30</title></rect>
+<rect x="106" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2025-12-31</title></rect>
+<rect x="106" y="222" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-01</title></rect>
+<rect x="106" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-01-02</title></rect>
+<rect x="106" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-03</title></rect>
+<text x="120" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Jan</text>
+<rect x="120" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-04</title></rect>
+<rect x="120" y="180" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-01-05</title></rect>
+<rect x="120" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-01-06</title></rect>
+<rect x="120" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-07</title></rect>
+<rect x="120" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-01-08</title></rect>
+<rect x="120" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>13 on 2026-01-09</title></rect>
+<rect x="120" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-10</title></rect>
+<rect x="134" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2026-01-11</title></rect>
+<rect x="134" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>35 on 2026-01-12</title></rect>
+<rect x="134" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>40 on 2026-01-13</title></rect>
+<rect x="134" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>18 on 2026-01-14</title></rect>
+<rect x="134" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>45 on 2026-01-15</title></rect>
+<rect x="134" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>50 on 2026-01-16</title></rect>
+<rect x="134" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-17</title></rect>
+<rect x="148" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-18</title></rect>
+<rect x="148" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>22 on 2026-01-19</title></rect>
+<rect x="148" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-20</title></rect>
+<rect x="148" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-01-21</title></rect>
+<rect x="148" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-01-22</title></rect>
+<rect x="148" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-01-23</title></rect>
+<rect x="148" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-24</title></rect>
+<rect x="162" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-25</title></rect>
+<rect x="162" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>32 on 2026-01-26</title></rect>
+<rect x="162" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-27</title></rect>
+<rect x="162" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-01-28</title></rect>
+<rect x="162" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-01-29</title></rect>
+<rect x="162" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>9 on 2026-01-30</title></rect>
+<rect x="162" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-01-31</title></rect>
+<text x="176" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Feb</text>
+<rect x="176" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-01</title></rect>
+<rect x="176" y="180" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-02</title></rect>
+<rect x="176" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-02-03</title></rect>
+<rect x="176" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>11 on 2026-02-04</title></rect>
+<rect x="176" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>6 on 2026-02-05</title></rect>
+<rect x="176" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-02-06</title></rect>
+<rect x="176" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-02-07</title></rect>
+<rect x="190" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-02-08</title></rect>
+<rect x="190" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>33 on 2026-02-09</title></rect>
+<rect x="190" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>11 on 2026-02-10</title></rect>
+<rect x="190" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>68 on 2026-02-11</title></rect>
+<rect x="190" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>72 on 2026-02-12</title></rect>
+<rect x="190" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>25 on 2026-02-13</title></rect>
+<rect x="190" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-14</title></rect>
+<rect x="204" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-15</title></rect>
+<rect x="204" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>24 on 2026-02-16</title></rect>
+<rect x="204" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-02-17</title></rect>
+<rect x="204" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>25 on 2026-02-18</title></rect>
+<rect x="204" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>26 on 2026-02-19</title></rect>
+<rect x="204" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>10 on 2026-02-20</title></rect>
+<rect x="204" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-21</title></rect>
+<rect x="218" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>50 on 2026-02-22</title></rect>
+<rect x="218" y="180" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2026-02-23</title></rect>
+<rect x="218" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-02-24</title></rect>
+<rect x="218" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>63 on 2026-02-25</title></rect>
+<rect x="218" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>17 on 2026-02-26</title></rect>
+<rect x="218" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>11 on 2026-02-27</title></rect>
+<rect x="218" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-02-28</title></rect>
+<text x="232" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Mar</text>
+<rect x="232" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>10 on 2026-03-01</title></rect>
+<rect x="232" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>74 on 2026-03-02</title></rect>
+<rect x="232" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-03-03</title></rect>
+<rect x="232" y="208" width="11" height="11" fill="#f26b38"><title>129 on 2026-03-04</title></rect>
+<rect x="232" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>91 on 2026-03-05</title></rect>
+<rect x="232" y="236" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-06</title></rect>
+<rect x="232" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>63 on 2026-03-07</title></rect>
+<rect x="246" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-08</title></rect>
+<rect x="246" y="180" width="11" height="11" fill="#f26b38"><title>145 on 2026-03-09</title></rect>
+<rect x="246" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>15 on 2026-03-10</title></rect>
+<rect x="246" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-03-11</title></rect>
+<rect x="246" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>11 on 2026-03-12</title></rect>
+<rect x="246" y="236" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-13</title></rect>
+<rect x="246" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-14</title></rect>
+<rect x="260" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-03-15</title></rect>
+<rect x="260" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-03-16</title></rect>
+<rect x="260" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-17</title></rect>
+<rect x="260" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-03-18</title></rect>
+<rect x="260" y="222" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-19</title></rect>
+<rect x="260" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-03-20</title></rect>
+<rect x="260" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-03-21</title></rect>
+<rect x="274" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-03-22</title></rect>
+<rect x="274" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>43 on 2026-03-23</title></rect>
+<rect x="274" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>13 on 2026-03-24</title></rect>
+<rect x="274" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-03-25</title></rect>
+<rect x="274" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2026-03-26</title></rect>
+<rect x="274" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-03-27</title></rect>
+<rect x="274" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-03-28</title></rect>
+<rect x="288" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-03-29</title></rect>
+<rect x="288" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2026-03-30</title></rect>
+<rect x="288" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-03-31</title></rect>
+<rect x="288" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-04-01</title></rect>
+<rect x="288" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-04-02</title></rect>
+<rect x="288" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-04-03</title></rect>
+<rect x="288" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-04-04</title></rect>
+<text x="302" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Apr</text>
+<rect x="302" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-04-05</title></rect>
+<rect x="302" y="180" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-04-06</title></rect>
+<rect x="302" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-07</title></rect>
+<rect x="302" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-04-08</title></rect>
+<rect x="302" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-04-09</title></rect>
+<rect x="302" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-04-10</title></rect>
+<rect x="302" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-11</title></rect>
+<rect x="316" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-12</title></rect>
+<rect x="316" y="180" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-04-13</title></rect>
+<rect x="316" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-14</title></rect>
+<rect x="316" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-04-15</title></rect>
+<rect x="316" y="222" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-16</title></rect>
+<rect x="316" y="236" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-17</title></rect>
+<rect x="316" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-18</title></rect>
+<rect x="330" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-19</title></rect>
+<rect x="330" y="180" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-20</title></rect>
+<rect x="330" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-21</title></rect>
+<rect x="330" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-22</title></rect>
+<rect x="330" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>38 on 2026-04-23</title></rect>
+<rect x="330" y="236" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-24</title></rect>
+<rect x="330" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-25</title></rect>
+<rect x="344" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-04-26</title></rect>
+<rect x="344" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>40 on 2026-04-27</title></rect>
+<rect x="344" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>57 on 2026-04-28</title></rect>
+<rect x="344" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>44 on 2026-04-29</title></rect>
+<rect x="344" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>13 on 2026-04-30</title></rect>
+<rect x="344" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>14 on 2026-05-01</title></rect>
+<rect x="344" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-02</title></rect>
+<text x="358" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">May</text>
+<rect x="358" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-03</title></rect>
+<rect x="358" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2026-05-04</title></rect>
+<rect x="358" y="194" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-05</title></rect>
+<rect x="358" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>8 on 2026-05-06</title></rect>
+<rect x="358" y="222" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-07</title></rect>
+<rect x="358" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-05-08</title></rect>
+<rect x="358" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-05-09</title></rect>
+<rect x="372" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-10</title></rect>
+<rect x="372" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>41 on 2026-05-11</title></rect>
+<rect x="372" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>17 on 2026-05-12</title></rect>
+<rect x="372" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>30 on 2026-05-13</title></rect>
+<rect x="372" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>30 on 2026-05-14</title></rect>
+<rect x="372" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-05-15</title></rect>
+<rect x="372" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-16</title></rect>
+<rect x="386" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-17</title></rect>
+<rect x="386" y="180" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-18</title></rect>
+<rect x="386" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>15 on 2026-05-19</title></rect>
+<rect x="386" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-20</title></rect>
+<rect x="386" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-05-21</title></rect>
+<rect x="386" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>6 on 2026-05-22</title></rect>
+<rect x="386" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>6 on 2026-05-23</title></rect>
+<rect x="400" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-05-24</title></rect>
+<rect x="400" y="180" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2026-05-25</title></rect>
+<rect x="400" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>2 on 2026-05-26</title></rect>
+<rect x="400" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>17 on 2026-05-27</title></rect>
+<rect x="400" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>16 on 2026-05-28</title></rect>
+<rect x="400" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>30 on 2026-05-29</title></rect>
+<rect x="400" y="250" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>15 on 2026-05-30</title></rect>
+<rect x="414" y="166" width="11" height="11" fill="#f26b38"><title>172 on 2026-05-31</title></rect>
+<rect x="414" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>91 on 2026-06-01</title></rect>
+<rect x="414" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>57 on 2026-06-02</title></rect>
+<rect x="414" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>23 on 2026-06-03</title></rect>
+<rect x="414" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-06-04</title></rect>
+<rect x="414" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>50 on 2026-06-05</title></rect>
+<rect x="414" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>51 on 2026-06-06</title></rect>
+<text x="428" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Jun</text>
+<rect x="428" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>14 on 2026-06-07</title></rect>
+<rect x="428" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>19 on 2026-06-08</title></rect>
+<rect x="428" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-06-09</title></rect>
+<rect x="428" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>63 on 2026-06-10</title></rect>
+<rect x="428" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-06-11</title></rect>
+<rect x="428" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>9 on 2026-06-12</title></rect>
+<rect x="428" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-06-13</title></rect>
+<rect x="442" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-06-14</title></rect>
+<rect x="442" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>13 on 2026-06-15</title></rect>
+<rect x="442" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>29 on 2026-06-16</title></rect>
+<rect x="442" y="208" width="11" height="11" fill="#f26b38"><title>100 on 2026-06-17</title></rect>
+<rect x="442" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>57 on 2026-06-18</title></rect>
+<rect x="442" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>12 on 2026-06-19</title></rect>
+<rect x="442" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-06-20</title></rect>
+<rect x="456" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>72 on 2026-06-21</title></rect>
+<rect x="456" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>53 on 2026-06-22</title></rect>
+<rect x="456" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>29 on 2026-06-23</title></rect>
+<rect x="456" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-06-24</title></rect>
+<rect x="456" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>13 on 2026-06-25</title></rect>
+<rect x="456" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>11 on 2026-06-26</title></rect>
+<rect x="456" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-06-27</title></rect>
+<rect x="470" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-06-28</title></rect>
+<rect x="470" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>36 on 2026-06-29</title></rect>
+<rect x="470" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>4 on 2026-06-30</title></rect>
+<rect x="470" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>47 on 2026-07-01</title></rect>
+<rect x="470" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>20 on 2026-07-02</title></rect>
+<rect x="470" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>23 on 2026-07-03</title></rect>
+<rect x="470" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-04</title></rect>
+<text x="484" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Jul</text>
+<rect x="484" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>25 on 2026-07-05</title></rect>
+<rect x="484" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>22 on 2026-07-06</title></rect>
+<rect x="484" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>23 on 2026-07-07</title></rect>
+<rect x="484" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>12 on 2026-07-08</title></rect>
+<rect x="484" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>52 on 2026-07-09</title></rect>
+<rect x="484" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>10 on 2026-07-10</title></rect>
+<rect x="484" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-11</title></rect>
+<rect x="498" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-12</title></rect>
+<rect x="498" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>41 on 2026-07-13</title></rect>
+<rect x="498" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>25 on 2026-07-14</title></rect>
+<rect x="498" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>36 on 2026-07-15</title></rect>
+<rect x="498" y="222" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-16</title></rect>
+<rect x="498" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>18 on 2026-07-17</title></rect>
+<rect x="498" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>49 on 2026-07-18</title></rect>
+<rect x="512" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-07-19</title></rect>
+<rect x="512" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>41 on 2026-07-20</title></rect>
+<rect x="512" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-07-21</title></rect>
+<rect x="512" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-07-22</title></rect>
+<rect x="512" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>19 on 2026-07-23</title></rect>
+<rect x="512" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-07-24</title></rect>
+<rect x="512" y="250" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-25</title></rect>
+<rect x="526" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-07-26</title></rect>
+<rect x="526" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>30 on 2026-07-27</title></rect>
+<rect x="526" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>69 on 2026-07-28</title></rect>
+<rect x="526" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>26 on 2026-07-29</title></rect>
+<rect x="526" y="222" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>15 on 2026-07-30</title></rect>
+<rect x="526" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>43 on 2026-07-31</title></rect>
+<rect x="526" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-08-01</title></rect>
+<text x="540" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Aug</text>
+<rect x="540" y="166" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>17 on 2026-08-02</title></rect>
+<rect x="540" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>23 on 2026-08-03</title></rect>
+<rect x="540" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>18 on 2026-08-04</title></rect>
+<rect x="540" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-08-05</title></rect>
+<rect x="540" y="222" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-08-06</title></rect>
+<rect x="540" y="236" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-08-07</title></rect>
+<rect x="540" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>7 on 2026-08-08</title></rect>
+<rect x="554" y="166" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-08-09</title></rect>
+<rect x="554" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>49 on 2026-08-10</title></rect>
+<rect x="554" y="194" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>18 on 2026-08-11</title></rect>
+<rect x="554" y="208" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>9 on 2026-08-12</title></rect>
+<rect x="554" y="222" width="11" height="11" fill="#f26b38"><title>145 on 2026-08-13</title></rect>
+<rect x="554" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>82 on 2026-08-14</title></rect>
+<rect x="554" y="250" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>21 on 2026-08-15</title></rect>
+<rect x="568" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>5 on 2026-08-16</title></rect>
+<rect x="568" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>67 on 2026-08-17</title></rect>
+<rect x="568" y="194" width="11" height="11" fill="#f26b38"><title>116 on 2026-08-18</title></rect>
+<rect x="568" y="208" width="11" height="11" fill="#f26b38"><title>115 on 2026-08-19</title></rect>
+<rect x="568" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>38 on 2026-08-20</title></rect>
+<rect x="568" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>41 on 2026-08-21</title></rect>
+<rect x="568" y="250" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>28 on 2026-08-22</title></rect>
+<rect x="582" y="166" width="11" height="11" fill="#f26b38"><title>142 on 2026-08-23</title></rect>
+<rect x="582" y="180" width="11" height="11" fill="#f26b38"><title>97 on 2026-08-24</title></rect>
+<rect x="582" y="194" width="11" height="11" fill="#f26b38"><title>110 on 2026-08-25</title></rect>
+<rect x="582" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>71 on 2026-08-26</title></rect>
+<rect x="582" y="222" width="11" height="11" fill="#f26b38"><title>321 on 2026-08-27</title></rect>
+<rect x="582" y="236" width="11" height="11" fill="#f26b38"><title>101 on 2026-08-28</title></rect>
+<rect x="582" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>77 on 2026-08-29</title></rect>
+<rect x="596" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>57 on 2026-08-30</title></rect>
+<rect x="596" y="180" width="11" height="11" fill="#f26b38"><title>182 on 2026-08-31</title></rect>
+<rect x="596" y="194" width="11" height="11" fill="#f26b38"><title>147 on 2026-09-01</title></rect>
+<rect x="596" y="208" width="11" height="11" fill="#f26b38"><title>93 on 2026-09-02</title></rect>
+<rect x="596" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>65 on 2026-09-03</title></rect>
+<rect x="596" y="236" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>14 on 2026-09-04</title></rect>
+<rect x="596" y="250" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>26 on 2026-09-05</title></rect>
+<text x="610" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Sep</text>
+<rect x="610" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>54 on 2026-09-06</title></rect>
+<rect x="610" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>68 on 2026-09-07</title></rect>
+<rect x="610" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>8 on 2026-09-08</title></rect>
+<rect x="610" y="208" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-09-09</title></rect>
+<rect x="610" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>91 on 2026-09-10</title></rect>
+<rect x="610" y="236" width="11" height="11" fill="#f26b38"><title>107 on 2026-09-11</title></rect>
+<rect x="610" y="250" width="11" height="11" fill="#f26b38"><title>92 on 2026-09-12</title></rect>
+<rect x="624" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>63 on 2026-09-13</title></rect>
+<rect x="624" y="180" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>78 on 2026-09-14</title></rect>
+<rect x="624" y="194" width="11" height="11" fill="#f26b38"><title>163 on 2026-09-15</title></rect>
+<rect x="624" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>81 on 2026-09-16</title></rect>
+<rect x="624" y="222" width="11" height="11" fill="#f26b38"><title>144 on 2026-09-17</title></rect>
+<rect x="624" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>51 on 2026-09-18</title></rect>
+<rect x="624" y="250" width="11" height="11" fill="#f26b38"><title>96 on 2026-09-19</title></rect>
+<rect x="638" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>78 on 2026-09-20</title></rect>
+<rect x="638" y="180" width="11" height="11" fill="#f26b38"><title>105 on 2026-09-21</title></rect>
+<rect x="638" y="194" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>73 on 2026-09-22</title></rect>
+<rect x="638" y="208" width="11" height="11" fill="#f26b38"><title>183 on 2026-09-23</title></rect>
+<rect x="638" y="222" width="11" height="11" fill="#f26b38"><title>110 on 2026-09-24</title></rect>
+<rect x="638" y="236" width="11" height="11" fill="#f26b38"><title>199 on 2026-09-25</title></rect>
+<rect x="638" y="250" width="11" height="11" fill="#f26b38"><title>106 on 2026-09-26</title></rect>
+<rect x="652" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>69 on 2026-09-27</title></rect>
+<rect x="652" y="180" width="11" height="11" fill="#f26b38"><title>196 on 2026-09-28</title></rect>
+<rect x="652" y="194" width="11" height="11" fill="#f26b38"><title>177 on 2026-09-29</title></rect>
+<rect x="652" y="208" width="11" height="11" fill="#f26b38"><title>103 on 2026-09-30</title></rect>
+<rect x="652" y="222" width="11" height="11" fill="#f26b38"><title>220 on 2026-10-01</title></rect>
+<rect x="652" y="236" width="11" height="11" fill="#f26b38"><title>281 on 2026-10-02</title></rect>
+<rect x="652" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>68 on 2026-10-03</title></rect>
+<text x="666" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Oct</text>
+<rect x="666" y="166" width="11" height="11" fill="#f26b38"><title>376 on 2026-10-04</title></rect>
+<rect x="666" y="180" width="11" height="11" fill="#f26b38"><title>121 on 2026-10-05</title></rect>
+<rect x="666" y="194" width="11" height="11" fill="#f26b38"><title>518 on 2026-10-06</title></rect>
+<rect x="666" y="208" width="11" height="11" fill="#f26b38"><title>154 on 2026-10-07</title></rect>
+<rect x="666" y="222" width="11" height="11" fill="#f26b38"><title>190 on 2026-10-08</title></rect>
+<rect x="666" y="236" width="11" height="11" fill="#f26b38"><title>232 on 2026-10-09</title></rect>
+<rect x="666" y="250" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>25 on 2026-10-10</title></rect>
+<rect x="680" y="166" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>3 on 2026-10-11</title></rect>
+<rect x="680" y="180" width="11" height="11" fill="#f26b38"><title>139 on 2026-10-12</title></rect>
+<rect x="680" y="194" width="11" height="11" fill="#f26b38"><title>92 on 2026-10-13</title></rect>
+<rect x="680" y="208" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>28 on 2026-10-14</title></rect>
+<rect x="680" y="222" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>52 on 2026-10-15</title></rect>
+<rect x="680" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>38 on 2026-10-16</title></rect>
+<rect x="680" y="250" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-10-17</title></rect>
+<rect x="694" y="166" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>44 on 2026-10-18</title></rect>
+<rect x="694" y="180" width="11" height="11" fill="#f26b38"><title>133 on 2026-10-19</title></rect>
+<rect x="694" y="194" width="11" height="11" fill="rgba(242,107,56,0.28)"><title>1 on 2026-10-20</title></rect>
+<rect x="694" y="208" width="11" height="11" fill="#f26b38"><title>136 on 2026-10-21</title></rect>
+<rect x="694" y="222" width="11" height="11" fill="#f26b38"><title>345 on 2026-10-22</title></rect>
+<rect x="694" y="236" width="11" height="11" fill="#f26b38"><title>340 on 2026-10-23</title></rect>
+<rect x="694" y="250" width="11" height="11" fill="#f26b38"><title>238 on 2026-10-24</title></rect>
+<rect x="708" y="166" width="11" height="11" fill="#f26b38"><title>160 on 2026-10-25</title></rect>
+<rect x="708" y="180" width="11" height="11" fill="#f26b38"><title>301 on 2026-10-26</title></rect>
+<rect x="708" y="194" width="11" height="11" fill="#f26b38"><title>567 on 2026-10-27</title></rect>
+<rect x="708" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>41 on 2026-10-28</title></rect>
+<rect x="708" y="222" width="11" height="11" fill="#f26b38"><title>356 on 2026-10-29</title></rect>
+<rect x="708" y="236" width="11" height="11" fill="#f26b38"><title>214 on 2026-10-30</title></rect>
+<rect x="708" y="250" width="11" height="11" fill="#f26b38"><title>114 on 2026-10-31</title></rect>
+<text x="722" y="158" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="9" fill="#a9a69e">Nov</text>
+<rect x="722" y="166" width="11" height="11" fill="#f26b38"><title>430 on 2026-11-01</title></rect>
+<rect x="722" y="180" width="11" height="11" fill="#f26b38"><title>601 on 2026-11-02</title></rect>
+<rect x="722" y="194" width="11" height="11" fill="#f26b38"><title>394 on 2026-11-03</title></rect>
+<rect x="722" y="208" width="11" height="11" fill="#f26b38"><title>215 on 2026-11-04</title></rect>
+<rect x="722" y="222" width="11" height="11" fill="#f26b38"><title>402 on 2026-11-05</title></rect>
+<rect x="722" y="236" width="11" height="11" fill="#f26b38"><title>280 on 2026-11-06</title></rect>
+<rect x="722" y="250" width="11" height="11" fill="#f26b38"><title>389 on 2026-11-07</title></rect>
+<rect x="736" y="166" width="11" height="11" fill="#f26b38"><title>109 on 2026-11-08</title></rect>
+<rect x="736" y="180" width="11" height="11" fill="#f26b38"><title>200 on 2026-11-09</title></rect>
+<rect x="736" y="194" width="11" height="11" fill="#f26b38"><title>138 on 2026-11-10</title></rect>
+<rect x="736" y="208" width="11" height="11" fill="#f26b38"><title>249 on 2026-11-11</title></rect>
+<rect x="736" y="222" width="11" height="11" fill="#f26b38"><title>196 on 2026-11-12</title></rect>
+<rect x="736" y="236" width="11" height="11" fill="#f26b38"><title>241 on 2026-11-13</title></rect>
+<rect x="736" y="250" width="11" height="11" fill="#f26b38"><title>92 on 2026-11-14</title></rect>
+<rect x="750" y="166" width="11" height="11" fill="#f26b38"><title>258 on 2026-11-15</title></rect>
+<rect x="750" y="180" width="11" height="11" fill="#f26b38"><title>319 on 2026-11-16</title></rect>
+<rect x="750" y="194" width="11" height="11" fill="#f26b38"><title>116 on 2026-11-17</title></rect>
+<rect x="750" y="208" width="11" height="11" fill="#f26b38"><title>122 on 2026-11-18</title></rect>
+<rect x="750" y="222" width="11" height="11" fill="#f26b38"><title>108 on 2026-11-19</title></rect>
+<rect x="750" y="236" width="11" height="11" fill="#f26b38"><title>370 on 2026-11-20</title></rect>
+<rect x="750" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>88 on 2026-11-21</title></rect>
+<rect x="764" y="166" width="11" height="11" fill="#f26b38"><title>298 on 2026-11-22</title></rect>
+<rect x="764" y="180" width="11" height="11" fill="#f26b38"><title>543 on 2026-11-23</title></rect>
+<rect x="764" y="194" width="11" height="11" fill="#f26b38"><title>150 on 2026-11-24</title></rect>
+<rect x="764" y="208" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>70 on 2026-11-25</title></rect>
+<rect x="764" y="222" width="11" height="11" fill="#f26b38"><title>195 on 2026-11-26</title></rect>
+<rect x="764" y="236" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>85 on 2026-11-27</title></rect>
+<rect x="764" y="250" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>88 on 2026-11-28</title></rect>
+<rect x="778" y="166" width="11" height="11" fill="#f26b38"><title>116 on 2026-11-29</title></rect>
+<rect x="778" y="180" width="11" height="11" fill="rgba(242,107,56,0.5)"><title>22 on 2026-11-30</title></rect>
+<text x="24" y="281" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e">302 ACTIVE DAYS OF 366</text>
+<text x="816" y="281" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" text-anchor="end">BUSIEST 2026-11-02 (601)</text>
+<line x1="24" y1="299" x2="816" y2="299" stroke="rgba(231,227,216,0.22)"/>
+<text x="24" y="321" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#a9a69e" letter-spacing="0.6">CODE IN PUBLIC REPOS, BY LANGUAGE</text>
+<rect x="24" y="333" width="291.45940747353353" height="8" fill="#f26b38"/>
+<rect x="315.45940747353353" y="333" width="162.75633054660736" height="8" fill="#76b7a8"/>
+<rect x="478.21573802014086" y="333" width="62.23072323258589" height="8" fill="#a69ad9"/>
+<rect x="540.4464612527267" y="333" width="48.68479191752562" height="8" fill="#cfccc2"/>
+<rect x="589.1312531702524" y="333" width="43.60330529691231" height="8" fill="rgba(231,227,216,0.45)"/>
+<rect x="632.7345584671648" y="333" width="183.26544153283535" height="8" fill="rgba(231,227,216,0.18)"/>
+<rect x="24" y="355" width="8" height="8" fill="#f26b38"/>
+<text x="38" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">RUST 37%</text>
+<rect x="105.6" y="355" width="8" height="8" fill="#76b7a8"/>
+<text x="119.6" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">GO 21%</text>
+<rect x="174.8" y="355" width="8" height="8" fill="#a69ad9"/>
+<text x="188.8" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">DART 8%</text>
+<rect x="250.20000000000002" y="355" width="8" height="8" fill="#cfccc2"/>
+<text x="264.20000000000005" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">TYPESCRIPT 6%</text>
+<rect x="362.8" y="355" width="8" height="8" fill="rgba(231,227,216,0.45)"/>
+<text x="376.8" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">JAVASCRIPT 6%</text>
+<rect x="475.40000000000003" y="355" width="8" height="8" fill="rgba(231,227,216,0.18)"/>
+<text x="489.40000000000003" y="363" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#e7e3d8">OTHER 23%</text>
+</svg>
