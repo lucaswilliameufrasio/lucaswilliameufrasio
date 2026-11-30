@@ -2,7 +2,7 @@
 SRE at Grupo JCPM. I build the boring parts until they're interesting:
 release pipelines, observability, and the tools nobody else wants to maintain.
 
-<picture><source media="(max-width: 600px)" srcset="https://github.com/lucaswilliameufrasio/lucaswilliameufrasio/raw/master/assets/signals-phone.svg"><img src="./assets/signals.svg" width="100%" alt="21,596 contributions in the last 12 months, 52 public repositories pushed in the last 30 days, 175 original public repositories, on GitHub since 2017. Code by language: Rust 37%, Go 21%, Dart 8%, TypeScript 6%, JavaScript 6%."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://github.com/lucaswilliameufrasio/lucaswilliameufrasio/raw/master/assets/signals-phone.svg"><img src="./assets/signals.svg" width="100%" alt="21,733 contributions in the last 12 months, 53 public repositories pushed in the last 30 days, 175 original public repositories, on GitHub since 2017. Code by language: Rust 37%, Go 21%, Dart 8%, TypeScript 6%, JavaScript 5%."></picture>
 
 ## Shipping
 
@@ -14,7 +14,7 @@ release pipelines, observability, and the tools nobody else wants to maintain.
 - **[jira-mcp](https://github.com/lucaswilliameufrasio/jira-mcp)** — production-ready
   Model Context Protocol server for Jira Cloud and Data Center. Go binary with
   local stdio, self-hosted HTTP/OAuth, contract tests, pinned CI, and releases
-  for Linux, macOS, and Windows.<br><sub>Go · release v1.2.0 · pushed 2026-11-26</sub>
+  for Linux, macOS, and Windows.<br><sub>Go · release v1.2.0 · pushed 2026-11-30</sub>
 - **[share-secrets](https://github.com/lucaswilliameufrasio/share-secrets)** —
   experimental, self-hosted single-use secret sharing for when corporate mail
   filters block password-manager invites. Secrets are encrypted in the browser
@@ -25,7 +25,7 @@ release pipelines, observability, and the tools nobody else wants to maintain.
 - **[disposable-domain-verifier](https://github.com/lucaswilliameufrasio/disposable-domain-verifier)** —
   disposable-email detector, live at
   [disposable-domain-verifier.lucaswilliameufrasio.com](https://disposable-domain-verifier.lucaswilliameufrasio.com)
-  with a daily self-updating blocklist.<br><sub>Rust · pushed 2026-11-29</sub>
+  with a daily self-updating blocklist.<br><sub>Rust · pushed 2026-11-30</sub>
 - **[mobile-release](https://github.com/lucaswilliameufrasio/mobile-release)** —
   Go CLI + shared Fastlane lanes to release Expo, Flutter and KMP apps.
   Secrets materialized as files, never printed.<br><sub>Go · release v2.5.0 · pushed 2026-11-22</sub>
@@ -48,11 +48,11 @@ release pipelines, observability, and the tools nobody else wants to maintain.
 
 ## Latest public pushes
 
-- **[tucupi](https://github.com/lucaswilliameufrasio/tucupi)**<br><sub>Rust · pushed 2026-11-30</sub>
-- **[oci-mirror](https://github.com/lucaswilliameufrasio/oci-mirror)** — Copy container images into GHCR, Gitea, or any OCI registry so CI stops hitting Docker Hub pull limits.<br><sub>Shell · pushed 2026-11-30</sub>
-- **[pgbouncer-docker](https://github.com/lucaswilliameufrasio/pgbouncer-docker)** — PgBouncer Docker image with CI/CD<br><sub>Shell · pushed 2026-11-30</sub>
-- **[agent-skills](https://github.com/lucaswilliameufrasio/agent-skills)** — A curated collection of reusable AI agent skills<br><sub>Python · pushed 2026-11-30</sub>
-- **[tailscale-forwarder](https://github.com/lucaswilliameufrasio/tailscale-forwarder)**<br><sub>Go · pushed 2026-11-29</sub>
+- **[tailscale-forwarder](https://github.com/lucaswilliameufrasio/tailscale-forwarder)**<br><sub>Go · pushed 2026-11-30</sub>
+- **[goldsrc-server](https://github.com/lucaswilliameufrasio/goldsrc-server)** — Rust-native dedicated server compatible with official Steam Counter-Strike 1.6 clients<br><sub>Rust · pushed 2026-11-30</sub>
+- **[runner-fleet](https://github.com/lucaswilliameufrasio/runner-fleet)** — PoC de gestão self-hosted de GitHub Actions e runners; inclui os binários da distribuição original.<br><sub>Go · pushed 2026-11-30</sub>
+- **[jira-mcp](https://github.com/lucaswilliameufrasio/jira-mcp)** — Model Context Protocol server for Atlassian Jira — local stdio or remote HTTP with OAuth 2.0, built in Go.<br><sub>Go · pushed 2026-11-30</sub>
+- **[disposable-domain-verifier](https://github.com/lucaswilliameufrasio/disposable-domain-verifier)**<br><sub>Rust · pushed 2026-11-30</sub>
 
 ## Also me
 
