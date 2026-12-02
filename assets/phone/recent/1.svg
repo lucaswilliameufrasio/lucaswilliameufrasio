@@ -1,9 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="126" viewBox="0 0 420 126" role="img" aria-labelledby="title">
-<title id="title">goldsrc-server: Rust-native dedicated server compatible with official Steam Counter-Strike 1.6 clients (Rust, pushed 2026-11-30)</title>
-<rect x="0.5" y="0.5" width="419" height="125" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
-<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">goldsrc-server</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="78" viewBox="0 0 420 78" role="img" aria-labelledby="title">
+<title id="title">work-tracker (Rust, pushed 2026-12-02)</title>
+<rect x="0.5" y="0.5" width="419" height="77" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">work-tracker</text>
 <text x="398" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
-<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Rust-native dedicated server compatible</text>
-<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">with official Steam Counter-Strike 1.6…</text>
-<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST  ·  PUSHED 2026-11-30</text>
+<text x="22" y="58" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST  ·  PUSHED 2026-12-02</text>
 </svg>

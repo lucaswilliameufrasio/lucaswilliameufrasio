@@ -1,8 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="98" viewBox="0 0 840 98" role="img" aria-labelledby="title">
-<title id="title">runner-fleet: PoC de gestão self-hosted de GitHub Actions e runners; inclui os binários da distribuição original. (Go, pushed 2026-11-30)</title>
-<rect x="0.5" y="0.5" width="839" height="97" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
-<text x="28" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#e7e3d8" font-weight="600">runner-fleet</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="77" viewBox="0 0 840 77" role="img" aria-labelledby="title">
+<title id="title">tailscale-forwarder (Go, pushed 2026-12-01)</title>
+<rect x="0.5" y="0.5" width="839" height="76" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="28" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#e7e3d8" font-weight="600">tailscale-forwarder</text>
 <text x="812" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a9a69e" text-anchor="end">↗</text>
-<text x="28" y="55" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#cfccc2">PoC de gestão self-hosted de GitHub Actions e runners; inclui os binários da distribuição original.</text>
-<text x="28" y="78" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#76b7a8" letter-spacing="0.6">GO  ·  PUSHED 2026-11-30</text>
+<text x="28" y="57" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#76b7a8" letter-spacing="0.6">GO  ·  PUSHED 2026-12-01</text>
 </svg>
