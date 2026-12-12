@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="473" viewBox="0 0 420 473" role="img" aria-labelledby="title">
-<title id="title">Public signals: 25,311 contributions in the last 12 months, 75 public repositories pushed in the last 30 days, 197 original public repositories, on GitHub since 2017. Code by language: Rust 33%, Go 18%, TypeScript 7%, Dart 6%, C 5%.</title>
+<title id="title">Public signals: 25,357 contributions in the last 12 months, 75 public repositories pushed in the last 30 days, 197 original public repositories, on GitHub since 2017. Code by language: Rust 33%, Go 18%, TypeScript 7%, Dart 6%, C 5%.</title>
 <rect x="0.5" y="0.5" width="419" height="472" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
 <text x="22" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#f26b38" letter-spacing="1">PUBLIC SIGNALS</text>
-<text x="398" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" text-anchor="end" letter-spacing="1">AS OF 2026-12-11</text>
+<text x="398" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" text-anchor="end" letter-spacing="1">AS OF 2026-12-12</text>
 <line x1="22" y1="50" x2="398" y2="50" stroke="rgba(231,227,216,0.22)"/>
 <text x="22" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" letter-spacing="0.6">CONTRIBUTIONS · 12 MO</text>
-<text x="22" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#e7e3d8" font-weight="500">25,311</text>
+<text x="22" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#e7e3d8" font-weight="500">25,357</text>
 <text x="210" y="76" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" letter-spacing="0.6">REPOS PUSHED · 30 DAYS</text>
 <text x="210" y="110" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#e7e3d8" font-weight="500">75</text>
 <text x="22" y="138" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" letter-spacing="0.6">ORIGINAL PUBLIC REPOS</text>
@@ -197,19 +197,20 @@
 <rect x="379" y="228" width="11" height="11" fill="#f26b38"><title>648 on 2026-12-06</title></rect>
 <rect x="379" y="242" width="11" height="11" fill="#f26b38"><title>555 on 2026-12-07</title></rect>
 <rect x="379" y="256" width="11" height="11" fill="#f26b38"><title>595 on 2026-12-08</title></rect>
-<rect x="379" y="270" width="11" height="11" fill="#f26b38"><title>546 on 2026-12-09</title></rect>
-<rect x="379" y="284" width="11" height="11" fill="#f26b38"><title>248 on 2026-12-10</title></rect>
+<rect x="379" y="270" width="11" height="11" fill="#f26b38"><title>547 on 2026-12-09</title></rect>
+<rect x="379" y="284" width="11" height="11" fill="#f26b38"><title>251 on 2026-12-10</title></rect>
 <rect x="379" y="298" width="11" height="11" fill="rgba(231,227,216,0.07)"><title>0 on 2026-12-11</title></rect>
-<text x="22" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e">169 ACTIVE DAYS OF 181</text>
+<rect x="379" y="312" width="11" height="11" fill="rgba(242,107,56,0.75)"><title>42 on 2026-12-12</title></rect>
+<text x="22" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e">170 ACTIVE DAYS OF 182</text>
 <text x="398" y="343" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" text-anchor="end">BUSIEST 2026-12-06 (648)</text>
 <line x1="22" y1="361" x2="398" y2="361" stroke="rgba(231,227,216,0.22)"/>
 <text x="22" y="383" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#a9a69e" letter-spacing="0.6">CODE IN PUBLIC REPOS, BY LANGUAGE</text>
-<rect x="22" y="395" width="125.18326803674351" height="8" fill="#f26b38"/>
-<rect x="147.18326803674353" y="395" width="66.6476278700005" height="8" fill="#76b7a8"/>
-<rect x="213.83089590674405" y="395" width="26.661309872622603" height="8" fill="#a69ad9"/>
-<rect x="240.49220577936666" y="395" width="24.320111093766926" height="8" fill="#cfccc2"/>
-<rect x="264.81231687313357" y="395" width="18.41493146630295" height="8" fill="rgba(231,227,216,0.45)"/>
-<rect x="283.2272483394365" y="395" width="114.77275166056351" height="8" fill="rgba(231,227,216,0.18)"/>
+<rect x="22" y="395" width="125.19247275130557" height="8" fill="#f26b38"/>
+<rect x="147.19247275130556" y="395" width="66.64369336077316" height="8" fill="#76b7a8"/>
+<rect x="213.83616611207873" y="395" width="26.66457382446309" height="8" fill="#a69ad9"/>
+<rect x="240.50073993654183" y="395" width="24.318675368227" height="8" fill="#cfccc2"/>
+<rect x="264.8194153047688" y="395" width="18.413844350075554" height="8" fill="rgba(231,227,216,0.45)"/>
+<rect x="283.2332596548444" y="395" width="114.76674034515563" height="8" fill="rgba(231,227,216,0.18)"/>
 <rect x="22" y="417" width="8" height="8" fill="#f26b38"/>
 <text x="36" y="425" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#e7e3d8">RUST 33%</text>
 <rect x="113.52" y="417" width="8" height="8" fill="#76b7a8"/>
