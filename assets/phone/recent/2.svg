@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="126" viewBox="0 0 420 126" role="img" aria-labelledby="title">
-<title id="title">ai-governance: Local-first AI governance: agents, skills, MCPs, model access and budget experiments (JavaScript, pushed 2026-12-16)</title>
+<title id="title">kyber-toys: Five independent toy projects exploring live SQL with PostgreSQL and Kyber. (Svelte, pushed 2026-12-17)</title>
 <rect x="0.5" y="0.5" width="419" height="125" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
-<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">ai-governance</text>
+<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">kyber-toys</text>
 <text x="398" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
-<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Local-first AI governance: agents, skills,</text>
-<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">MCPs, model access and budget experiments</text>
-<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">JAVASCRIPT  ·  PUSHED 2026-12-16</text>
+<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Five independent toy projects exploring</text>
+<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">live SQL with PostgreSQL and Kyber.</text>
+<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">SVELTE  ·  PUSHED 2026-12-17</text>
 </svg>
