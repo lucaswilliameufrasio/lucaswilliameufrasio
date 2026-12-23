@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="126" viewBox="0 0 420 126" role="img" aria-labelledby="title">
-<title id="title">ip-intelligence: IPinfo enrichment tools: Go CLI for batch analysis and a cached Rust API for IPv4 and IPv6. (Go, pushed 2026-12-22)</title>
+<title id="title">satchel: Encrypted, versioned file sync on storage the user already controls. (Rust, pushed 2026-12-23)</title>
 <rect x="0.5" y="0.5" width="419" height="125" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
-<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">ip-intelligence</text>
+<text x="22" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19" fill="#e7e3d8" font-weight="600">satchel</text>
 <text x="398" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="14" fill="#a9a69e" text-anchor="end">↗</text>
-<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">IPinfo enrichment tools: Go CLI for batch</text>
-<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">analysis and a cached Rust API for IPv4 an…</text>
-<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">GO  ·  PUSHED 2026-12-22</text>
+<text x="22" y="58" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">Encrypted, versioned file sync on storage</text>
+<text x="22" y="82" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" fill="#cfccc2">the user already controls.</text>
+<text x="22" y="106" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#76b7a8" letter-spacing="0.6">RUST  ·  PUSHED 2026-12-23</text>
 </svg>
