@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="77" viewBox="0 0 840 77" role="img" aria-labelledby="title">
-<title id="title">cururu (Rust, pushed 2026-12-23)</title>
-<rect x="0.5" y="0.5" width="839" height="76" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
-<text x="28" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#e7e3d8" font-weight="600">cururu</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="119" viewBox="0 0 840 119" role="img" aria-labelledby="title">
+<title id="title">blood-lab: Jogo de navegador e backend de ranking escritos em Blood, com simulador de partidas e comparação com Rust (JavaScript, pushed 2026-12-24)</title>
+<rect x="0.5" y="0.5" width="839" height="118" rx="6" fill="#111315" stroke="rgba(231,227,216,0.22)"/>
+<text x="28" y="34" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" fill="#e7e3d8" font-weight="600">blood-lab</text>
 <text x="812" y="33" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#a9a69e" text-anchor="end">↗</text>
-<text x="28" y="57" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#76b7a8" letter-spacing="0.6">RUST  ·  PUSHED 2026-12-23</text>
+<text x="28" y="55" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#cfccc2">Jogo de navegador e backend de ranking escritos em Blood, com simulador de partidas e comparação com</text>
+<text x="28" y="76" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="14" fill="#cfccc2">Rust</text>
+<text x="28" y="99" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#76b7a8" letter-spacing="0.6">JAVASCRIPT  ·  PUSHED 2026-12-24</text>
 </svg>
